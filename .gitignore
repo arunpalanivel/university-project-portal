@@ -1,0 +1,24 @@
+# Ignore build and class files
+*.class
+*.log
+*.tmp
+*.bak
+
+# Ignore IDE settings
+/.idea/
+/.vscode/
+/*.iml
+
+# Ignore output directories
+/out/
+/target/
+
+# Ignore local database
+/database/project_portal.db
+
+# Ignore libraries (optional, since they’re local)
+WEB-INF/lib/*.jar
+
+# OS specific
+.DS_Store
+Thumbs.db
